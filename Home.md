@@ -40,122 +40,47 @@
 
 Aula do dia 11/09 - Placa Mãe
 
+🔧 Conectores e Componentes
+PWM → conectores da FAN para controle de rotação.
+RGB 12V (4 pinos) → iluminação simples.
+ARGB 5V (3 pinos) → iluminação endereçável (mais efeitos).
+🔊 Speaker e Beeps
+Quando existe um speaker na placa-mãe, ele emite sons de diagnóstico (beeps):
+Bipes longos e espaçados → problema na memória RAM.
+Bipes rápidos sem espaços → problema na placa de vídeo.
+🖥️ POST (Power-On Self Test)
+É o auto-teste de inicialização realizado pela placa-mãe.
+Identifica se os principais componentes estão funcionando corretamente.
+🔌 Conectores Importantes
+USB:
+Portas azuis (3.0) → mais rápidas.
+Portas pretas (2.0) → mais lentas.
+SATA → usadas para conectar SSDs e HDDs.
+PCIe 1x → usado para placas adicionais como Wi-Fi, capturas de vídeo, etc.
 
-PLACA 1
+ Material produzido durante as aulas práticas de Hardware e Arquitetura de Computadores.
 
+Capturar
+1- CPU 4+4 2-VRM 3- Socket do processador 4- PWM FAN 5- ARGB 6- Debug 7- ATX 8- USB 3.0 9- USB C 10- CHA FAN 11- SATA 12- Painel frontal 13- USB 2.0 14- Audio 15- NVME SSD 16- Placa de video 17- Pci Express 1x 18- Pci Express 4x 19- Bateria 20- Memoria RAM 21-
 
-1- CPU (4+4)
+1- Socket do processador 2- VRM 3-PWM FAN 4- Memoria 5- CPU 4+4 6- Debug 7-ATX 8- SATA 9-
 
-2- VRM
+AULA DO DIA 16/09/2025 PLACAS MAE DA AMD A- entrada B- intermediario X- topo de linha
 
-3-socket do processador
+PLACA MAE DA INTEL H- entrada b- intermediaria Z- topo de linha
 
-4- PWM FAN
+AULA DO DIA 19/09/25 QUANTO TERMINA COM 50 É A MAIS BASICA quanto termina com 60 é a intermediaria quando termina com 70 é intermediaria para top
 
-5- ARGB
+AULA DO DIA 25/09/25 nvidia- dlss amd- fsr intel-
 
-6- DEBUG
+upscan
 
-7- ATX
+xt- extreme xtx- extreme max
 
-8- USB 3.X
-
-9- USB C
-
-10- CHA FAN
-
-11-SATA
-
-12- PAINEL FRONTAL
-
-13- USB 2.0
-
-14- AUDIO
-
-15- NVME SSD
-
-16- PLACA DE VIDEO
-
-17-PCI E 1X
-
-18- PCI EXPRESS 4X
-
-19- BATERIA
-
-20- MEMORIA RAM
-
-PLACA 2
-
-1-Socket
-
-2-
-
-3- PWN
-
-4-Memóris Ram
-
-5-Fonte CPU 2x2
-
-6-Debug Led
-
-7-ATX
-
-8-SATA
-
-9-USB C
-
-10- 
-
-11- USB
-
-12-
-
-13-Pci x1
-
-14-Bateria 
-
-15-Pci E
-
-AULA DO DIA 16/09
-
-Placa mãe
-
-AMD Ams (Ryzen 7000, 8000, 9000)
-
-A - Entrada (A620) Não Overclock
-
-B - Intermediaria (B650 e B840 B850)
-
-X - Topo de Linha (X670 e X870)
+FE/Founders Edition- edição do fabricante
 
 
-++++* Asus - Gigabyte (Aorus) - MSI
 
-- ASRock
-
-
-+++
-
-BIOSTAR - Colorfull - Maxsun
-
-Intel
-
-
-H - Entrada ()
-
-B - Intermediaria
-
-Z - Topo de Linha
-
-() Só Overclock
-
-AULA DO DIA 19/09
-
-Quando termina com 50 é a mais básica
-
-Quando termina com 60 é a intermediária
-
-Quando termina com 70 é a Intermediária para TOP
 
 
 
