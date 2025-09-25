@@ -85,11 +85,28 @@ Capturar
 
 1- Socket do processador 2- VRM 3-PWM FAN 4- Memoria 5- CPU 4+4 6- Debug 7-ATX 8- SATA 9-
 
-AULA DO DIA 16/09/2025 PLACAS MAE DA AMD A- entrada B- intermediario X- topo de linha
+AULA DO DIA 16/09/2025
+PLACAS MAE DA AMD 
 
-PLACA MAE DA INTEL H- entrada b- intermediaria Z- topo de linha
+A- entrada
 
-AULA DO DIA 19/09/25 QUANTO TERMINA COM 50 É A MAIS BASICA quanto termina com 60 é a intermediaria quando termina com 70 é intermediaria para top
+ B- intermediario
+
+ X- topo de linha
+
+
+PLACA MAE DA INTEL
+
+ H- entrada
+
+ b- intermediaria
+
+ Z- topo de linha
+
+AULA DO DIA 19/09/25
+ QUANTO TERMINA COM 50 É A MAIS BASICA 
+quanto termina com 60 é a intermediaria 
+quando termina com 70 é intermediaria para top
 
 AULA DO DIA 25/09/25 nvidia- dlss amd- fsr intel-
 
