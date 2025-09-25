@@ -105,10 +105,17 @@ PLACA MAE DA INTEL
 
 AULA DO DIA 19/09/25
  QUANTO TERMINA COM 50 É A MAIS BASICA 
-quanto termina com 60 é a intermediaria 
-quando termina com 70 é intermediaria para top
 
-AULA DO DIA 25/09/25 nvidia- dlss amd- fsr intel-
+ Quanto termina com 60 é a intermediaria 
+
+ Quando termina com 70 é intermediaria para top
+
+AULA DO DIA 25/09/25 nvidia-
+
+ dlss amd-
+
+ fsr intel-
+
 
 upscan
 
