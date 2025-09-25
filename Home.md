@@ -104,6 +104,7 @@ PLACA MAE DA INTEL
  Z- topo de linha
 
 AULA DO DIA 19/09/25
+
  QUANTO TERMINA COM 50 É A MAIS BASICA 
 
  Quanto termina com 60 é a intermediaria 
