@@ -222,6 +222,8 @@ Placa Mãe Asus Prime H610M-A, Chipset H610, Intel LGA 1700, mATX, DDR5, 90MB1G2
 
 https://www.terabyteshop.com.br/produto/29055/placa-mae-asus-prime-h610m-a-chipset-h610-intel-lga-1700-matx-ddr5-90mb1g20-m0eay0 
 
+**TOTAL** R$ 6.897,90
+
 
 **PC completo para trabalho pesado e edição de vídeo de R$8.000,00**
 
