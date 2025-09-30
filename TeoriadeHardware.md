@@ -190,6 +190,23 @@ Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de 
 | **VRAM** | Usada em jogos e IA |
 
 
+AULA DO DIA 30/09
+
+PC completo FullHD competitivo até $6.500,00
+
+Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Gaming OC, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-023, R$ 2.359,99
+
+https://www.terabyteshop.com.br/produto/36814/placa-de-video-msi-nvidia-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss-ray-tracing-912-v537-023
+
+Processador Intel Core i5 14400, 3.5 GHz (4.7GHz Turbo), 14ª Geração, 10-Cores 16-Threads, LGA 1700, BX8071514400, R$ 1.149,90
+
+https://www.terabyteshop.com.br/produto/27611/processador-intel-core-i5-14400-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400
+
+Placa Mãe Colorful iGame Z790D5 Loong Edition V20, Chipset Z790, Intel LGA 1700, ATX, DDR5, Branco, R$ 2.819,99 
+
+https://www.terabyteshop.com.br/produto/31213/placa-mae-colorful-igame-z790d5-loong-edition-v20-chipset-z790-intel-lga-1700-atx-ddr5-branco
+
+**TOTAL** R$ 6.329,88
 
 
 
