@@ -208,6 +208,15 @@ https://www.terabyteshop.com.br/produto/31213/placa-mae-colorful-igame-z790d5-lo
 
 **TOTAL** R$ 6.329,88
 
+**PC completo para 1440p Jogos modo história até R$10.000,00**
+
+Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070WF3-12GD, R$ 4.099,00 
+
+https://www.terabyteshop.com.br/produto/35380/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-windforce-sff-12gb-gddr7-dlss-ray-tracing-gv-n5070wf3-12gd?gad_source=1&gad_campaignid=22863459972&gbraid=0AAAAADm8AXR0HvYRysDjPgH8_imK296E3&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUIdMtsvGCDLqET3hQcBYwgpl02bLRCxITlkjyeLrPrdyv9EiJycq3xoCVp0QAvD_BwE
+
+Processador Intel Core i9 12900, 2.4GHz (5.1GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, BX8071512900, R$ 4.099,00
+
+https://www.terabyteshop.com.br/produto/20116/processador-intel-core-i9-12900-24ghz-51ghz-turbo-12-geracao-16-cores-24-threads-lga-1700?srsltid=AfmBOooJo8KiWiMjBuR4TbyVdsFV-3X9e6ph6sKpQwcJpBkOPwDcevnN 
 
 
 
