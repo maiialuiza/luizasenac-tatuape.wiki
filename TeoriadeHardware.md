@@ -214,9 +214,17 @@ Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB, GDDR7, DLS
 
 https://www.terabyteshop.com.br/produto/35380/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-windforce-sff-12gb-gddr7-dlss-ray-tracing-gv-n5070wf3-12gd?gad_source=1&gad_campaignid=22863459972&gbraid=0AAAAADm8AXR0HvYRysDjPgH8_imK296E3&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUIdMtsvGCDLqET3hQcBYwgpl02bLRCxITlkjyeLrPrdyv9EiJycq3xoCVp0QAvD_BwE
 
-Processador Intel Core i9 12900, 2.4GHz (5.1GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, BX8071512900, R$ 4.099,00
+Processador Intel Core i9 12900, 2.4GHz (5.1GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, BX8071512900, R$ 2.099,00
 
 https://www.terabyteshop.com.br/produto/20116/processador-intel-core-i9-12900-24ghz-51ghz-turbo-12-geracao-16-cores-24-threads-lga-1700?srsltid=AfmBOooJo8KiWiMjBuR4TbyVdsFV-3X9e6ph6sKpQwcJpBkOPwDcevnN 
+
+Placa Mãe Asus Prime H610M-A, Chipset H610, Intel LGA 1700, mATX, DDR5, 90MB1G20-M0EAY0, R$ 699,90
+
+https://www.terabyteshop.com.br/produto/29055/placa-mae-asus-prime-h610m-a-chipset-h610-intel-lga-1700-matx-ddr5-90mb1g20-m0eay0 
+
+
+**PC completo para trabalho pesado e edição de vídeo de R$8.000,00**
+
 
 
 
