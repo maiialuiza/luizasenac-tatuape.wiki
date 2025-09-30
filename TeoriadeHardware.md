@@ -190,7 +190,7 @@ Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de 
 | **VRAM** | Usada em jogos e IA |
 
 
-AULA DO DIA 30/09
+**AULA DO DIA 30/09**
 
 PC completo FullHD competitivo até $6.500,00
 
