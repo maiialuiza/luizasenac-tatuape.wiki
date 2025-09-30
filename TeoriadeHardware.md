@@ -83,46 +83,113 @@ Capturar
 
 
 
-1- Socket do processador 2- VRM 3-PWM FAN 4- Memoria 5- CPU 4+4 6- Debug 7-ATX 8- SATA 9-
-
-AULA DO DIA 16/09/2025
-PLACAS MAE DA AMD 
-
-A- entrada
-
- B- intermediario
-
- X- topo de linha
+1- Socket do processador
+ 2- VRM 
+3-PWM FAN 
+4- Memoria
+ 5- CPU 4+4 
+6- Debug 
+7-ATX 
+8- SATA
 
 
-PLACA MAE DA INTEL
+# 📚 Resumo de Aulas – Hardware e Tecnologias (Setembro/2025)  
 
- H- entrada
+Este repositório reúne minhas **anotações das aulas de hardware**, com foco em **placas-mãe**, **placas de vídeo** e **tecnologias gráficas**.  
 
- b- intermediaria
+---
 
- Z- topo de linha
+## 🖥️ Aula – 16/09/2025 | Placas-mãe  
 
-AULA DO DIA 19/09/25
+### 🔹 **AMD**
+- 🟢 **A** → Linha básica *(modelos de entrada, preço acessível)*  
+- 🟡 **B** → Linha intermediária *(bom custo x benefício, mais funções)*  
+- 🔴 **X** → Linha avançada *(alto desempenho, recursos completos)*  
 
- QUANTO TERMINA COM 50 É A MAIS BASICA 
+### 🔹 **Intel**
+- 🟢 **H** → Linha de entrada *(tarefas simples)*  
+- 🟡 **B** → Linha intermediária *(equilíbrio entre custo e performance)*  
+- 🔴 **Z** → Linha premium *(suporta overclock e funções extras)*  
 
- Quanto termina com 60 é a intermediaria 
+---
 
- Quando termina com 70 é intermediaria para top
+## 🎮 Aula – 19/09/2025 | Placas de Vídeo (GeForce Séries 30, 40 e 50)  
 
-AULA DO DIA 25/09/25 nvidia-
+📌 As placas da **NVIDIA GeForce** seguem uma lógica de numeração:  
 
- dlss amd-
+- 🔹 **Modelos terminados em 50** → Segmento de entrada  
+- 🔹 **Modelos terminados em 60** → Segmento intermediário  
+- 🔹 **Modelos terminados em 70** → Intermediário avançado *(quase topo de linha)*  
 
- fsr intel-
+---
+
+## 🚀 Aula – 25/09/2025 | Tecnologias Gráficas e Termos  
+
+### 🔹 **Tecnologias de Renderização**
+- 🟩 **NVIDIA** → DLSS *(Deep Learning Super Sampling)*  
+- 🟥 **AMD** → FSR *(FidelityFX Super Resolution)*  
+- 🟦 **Intel** → Upscan  
+
+### 🔹 **Sufixos das Placas AMD**
+- ⚡ **XT** → Extreme  
+- 🔥 **XTX** → Extreme Max  
+
+### 🔹 **Outros Termos**
+- 🖤 **FE (Founders Edition)** → Versão de referência oficial da **NVIDIA**  
+- 💾 **VRAM (Video RAM)** → Memória dedicada a:  
+  - 🎮 Jogos  
+  - 🤖 Inteligência Artificial  
+
+---
+
+## ✅ Conclusão  
+Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de vídeo, além de apresentar as **principais tecnologias gráficas** utilizadas por **AMD, Intel e NVIDIA**.  
+
+---
+
+## 📊 Tabelas Resumidas  
+
+### 🖥️ Placas-mãe  
+| Fabricante | Entrada | Intermediária | Topo de linha |
+|------------|---------|---------------|---------------|
+| **AMD**    | A       | B             | X             |
+| **Intel**  | H       | B             | Z             |
+
+---
+
+### 🎮 Séries de Placas de Vídeo (GeForce 30, 40 e 50)  
+| Final do modelo | Categoria                |
+|-----------------|--------------------------|
+| **50**          | Básica                   |
+| **60**          | Intermediária            |
+| **70**          | Intermediária / Avançada |
+
+---
+
+### 🚀 Tecnologias de Renderização  
+| Fabricante | Tecnologia |
+|------------|------------|
+| **NVIDIA** | DLSS       |
+| **AMD**    | FSR        |
+| **Intel**  | Upscan     |
+
+---
+
+### 🔹 Sufixos AMD  
+| Sufixo | Significado   |
+|--------|---------------|
+| **XT** | Extreme       |
+| **XTX**| Extreme Max   |
+
+---
+
+### 🔹 Outros Termos  
+| Termo | Definição |
+|-------|-----------|
+| **FE / Founders Edition** | Versão oficial de referência |
+| **VRAM** | Usada em jogos e IA |
 
 
-upscan
-
-xt- extreme xtx- extreme max
-
-FE/Founders Edition- edição do fabricante
 
 
 
