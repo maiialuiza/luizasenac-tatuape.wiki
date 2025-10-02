@@ -74,7 +74,17 @@
 * 01/10: Montagem elétrica
 * 01/10: Testes e ajustes
 * 01/10: Verificações finais
-* 01/10: Apresentação e encerramento do projeto
+* 01/10: Apresentação e encerramento do projeto  
+
+
+**Dificuldades do grupo**
+
+Desencapar o fio
+as rodas ficavam girando 
+A parte da eletrica 
+A solda 
+O parafuso
+
 
 
 
