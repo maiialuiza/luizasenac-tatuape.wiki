@@ -190,9 +190,8 @@ Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de 
 | **VRAM** | Usada em jogos e IA |
 
 
-**AULA DO DIA 30/09**
 
-# 🖥️ Builds Completas
+# 🖥️ Aula do dia 30/09
 
 ---
 
