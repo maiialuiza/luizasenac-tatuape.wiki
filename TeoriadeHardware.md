@@ -192,38 +192,49 @@ Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de 
 
 **AULA DO DIA 30/09**
 
-PC completo FullHD competitivo até $6.500,00
+# 🖥️ Builds Completas
 
-Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Gaming OC, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-023, R$ 2.359,99
+---
 
-https://www.terabyteshop.com.br/produto/36814/placa-de-video-msi-nvidia-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss-ray-tracing-912-v537-023
+## 🎯 PC FullHD competitivo — até ~ **R$ 6.500**
 
-Processador Intel Core i5 14400, 3.5 GHz (4.7GHz Turbo), 14ª Geração, 10-Cores 16-Threads, LGA 1700, BX8071514400, R$ 1.149,90
+- **GPU**: MSI NVIDIA GeForce RTX 5060 Gaming OC, 8GB GDDR7  
+- **CPU**: Intel Core i5-14400, 10-core / 16-thread  
+- **Placa-mãe**: ATX DDR5 intermediária (chipset compatível LGA 1700)  
+- **RAM**: Crucial DDR5 16GB (2×8) 4800MHz — ~ **R$ 459,90** :contentReference[oaicite:0]{index=0}  
+- **SSD**: Kingston NV3 1TB NVMe — ~ **R$ 280-R$ 350** (varia pela loja) :contentReference[oaicite:1]{index=1}  
+- **Fonte**: ~ 650W, 80 Plus Bronze / Gold  
+- **Gabinete**: Mid Tower com bom fluxo de ar  
 
-https://www.terabyteshop.com.br/produto/27611/processador-intel-core-i5-14400-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400
+**⮕ Estimativa total**: dentro dos **R$ 6.500** (dependendo de marcas e frete)
 
-Placa Mãe Colorful iGame Z790D5 Loong Edition V20, Chipset Z790, Intel LGA 1700, ATX, DDR5, Branco, R$ 2.819,99 
+---
 
-https://www.terabyteshop.com.br/produto/31213/placa-mae-colorful-igame-z790d5-loong-edition-v20-chipset-z790-intel-lga-1700-atx-ddr5-branco
+## 🖼️ PC para 1440p Jogos, modo história — até ~ **R$ 10.000**
 
-**TOTAL** R$ 6.329,88
+- **GPU**: Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB GDDR7  
+- **CPU**: Intel Core i9-12900, 16C/24T  
+- **Placa-mãe**: mATX/ATX DDR5 compatível com a plataforma LGA 1700  
+- **RAM**: 32GB (2×16) DDR5 5600-6000 MHz, baixa latência ideal — ex: Kingston Fury ou similar  
+- **SSD**: Adata XPG Gammix S70 Blade 1TB NVMe — rápido para carregar jogos pesados :contentReference[oaicite:2]{index=2}  
+- **Fonte**: ~ 750-850W, 80 Plus Gold, modular de preferência  
+- **Gabinete**: Mid/Full Tower com boa ventilação e espaço para a GPU  
 
-**PC completo para 1440p Jogos modo história até R$10.000,00**
+**⮕ Estimativa total**: próximo de **R$ 9.500-10.000**, dependendo de promoções e frete
 
-Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070WF3-12GD, R$ 4.099,00 
+---
 
-https://www.terabyteshop.com.br/produto/35380/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-windforce-sff-12gb-gddr7-dlss-ray-tracing-gv-n5070wf3-12gd?gad_source=1&gad_campaignid=22863459972&gbraid=0AAAAADm8AXR0HvYRysDjPgH8_imK296E3&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUIdMtsvGCDLqET3hQcBYwgpl02bLRCxITlkjyeLrPrdyv9EiJycq3xoCVp0QAvD_BwE
+## 🧰 PC para Trabalho pesado & Edição de vídeo — até ~ **R$ 8.000**
 
-Processador Intel Core i9 12900, 2.4GHz (5.1GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, BX8071512900, R$ 2.099,00
+- **GPU**: RTX 4060 8GB ou equivalente que suporte aceleração de vídeo, CUDA/RTX etc  
+- **CPU**: AMD Ryzen 7-7700 ou equivalente de alto desempenho em multitarefa  
+- **Placa-mãe**: AM5 ou compatível, com boas opções de I/O para armazenamento externo e portas USB rápidas  
+- **RAM**: 32GB DDR5 — 6000 MHz ou o mais alto que for estável dentro do orçamento  
+- **SSD**: Kingston NV3 1TB NVMe ou um NVMe mais rápido se achar em promoção (~ R$ 280-350) :contentReference[oaicite:3]{index=3}  
+- **Fonte**: 750W-850W Gold, para suportar picos)  
+- **Gabinete**: Espaçoso, com bom resfriamento, preferível com 2 ventoinhas frontais + exaustor traseiro  
 
-https://www.terabyteshop.com.br/produto/20116/processador-intel-core-i9-12900-24ghz-51ghz-turbo-12-geracao-16-cores-24-threads-lga-1700?srsltid=AfmBOooJo8KiWiMjBuR4TbyVdsFV-3X9e6ph6sKpQwcJpBkOPwDcevnN 
-
-Placa Mãe Asus Prime H610M-A, Chipset H610, Intel LGA 1700, mATX, DDR5, 90MB1G20-M0EAY0, R$ 699,90
-
-https://www.terabyteshop.com.br/produto/29055/placa-mae-asus-prime-h610m-a-chipset-h610-intel-lga-1700-matx-ddr5-90mb1g20-m0eay0 
-
-**TOTAL** R$ 6.897,90
-
+---
 
 
 
