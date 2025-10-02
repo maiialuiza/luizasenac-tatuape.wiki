@@ -225,19 +225,6 @@ https://www.terabyteshop.com.br/produto/29055/placa-mae-asus-prime-h610m-a-chips
 **TOTAL** R$ 6.897,90
 
 
-**PC completo para trabalho pesado e edição de vídeo de R$8.000,00**
-
-Placa De Vídeo RTX 4060 8GB Gddr6 128 Bits Xlr8 Dual Fan Verto Pny, R$ 3.063,98 
-
-https://www.kabum.com.br/produto/708642/placa-de-video-rtx-4060-8gb-gddr6-128-bits-xlr8-dual-fan-verto-pny?utm_id=21434223550&gad_source=1&gad_campaignid=21430282493&gbraid=0AAAAADx-HyEaT9Ag9vGhbwKRVl8vKqZ7-&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUIEhWq-hXl2lFfGCOJFWoLrNUHfCDvjK3PIlvVL-m1TeKaGW-tOLyxoCJMIQAvD_BwE
-
-Processador AMD Ryzen 7 7700, 5.3GHz Max Turbo, Cache 40MB, AM5, 8 Núcleos, Vídeo Integrado - 100-100000592BOX, R$ 1.769,00
-
-https://www.kabum.com.br/produto/405801/processador-amd-ryzen-7-7700-5-3ghz-max-turbo-cache-40mb-am5-8-nucleos-video-integrado-100-100000592box?utm_id=22429436063&gad_source=1&gad_campaignid=22429436063&gbraid=0AAAAADx-HyHLxuqEMcGPZ4VC0DBd2Jgx4&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUBSBpTQ0qo_uPyda9reFCbRLv4VElktccb4jVzqJNVyJ33-jrWw36BoCWzQQAvD_BwE
-
-Placa Mae Gigabyte B650M H, DDR5, Socket AMD AM5, M-ATX, Chipset AMD B650, B650M-H, R$ 799,99
-
-https://www.pichau.com.br/placa-mae-gigabyte-b650m-h-ddr5-socket-amd-am5-m-atx-chipset-amd-b650-b650m-h?gad_source=1&gad_campaignid=17426025554&gbraid=0AAAAADvAK90e4kElKWa5iSKjxUbXkja3D&gclid=CjwKCAjw_-3GBhAYEiwAjh9fUO5_P_dvYC5Ji2y795wr9QRbZ0Q8BPxK7LsRfAzbVAi5sL11VDriwRoCUqcQAvD_BwE
 
 
 
