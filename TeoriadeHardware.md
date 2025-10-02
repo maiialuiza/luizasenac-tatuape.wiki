@@ -197,13 +197,33 @@ Esses resumos ajudam a **identificar as categorias** de placas-mãe e placas de 
 
 ## 🎯 PC FullHD competitivo — até ~ **R$ 6.500**
 
-- **GPU**: MSI NVIDIA GeForce RTX 5060 Gaming OC, 8GB GDDR7  
-- **CPU**: Intel Core i5-14400, 10-core / 16-thread  
+- **GPU**: MSI NVIDIA GeForce RTX 5060 GDIA GeForce RTX 5060 Gaming OC, 8GB GDDR7  
+
+https://www.kabum.com.br/produto/801934/placa-de-video-msi-rtx-5060-8g-gaming-oc-nvidia-geforce-8gb-gddr7-128bits-dlss-4-opengl-4-6-geforce-rtx-5060-8g-gaming-oc?utm_id=22429436057&gad_source=1&gad_campaignid=22429436057&gbraid=0AAAAADx-HyEQ0aone-VrI7_uf0r70t0Sz&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDjhY0mog4Z1_AlJDYRI5yBRlG5p4QqHkzFSPCZR8ZQMNYkGVqcmLPRoCd9UQAvD_BwE
+
+- [**CPU**: Intel Core i5-14400, 10-core / 16-thread]
+
+https://www.kabum.com.br/produto/524576/processador-intel-core-i5-14400-14-geracao-3-5-ghz-4-7-ghz-turbo-cache-20mb-lga1700-bx8071514400?utm_id=21434223550&gad_source=1&gad_campaignid=21430282493&gbraid=0AAAAADx-HyFiupjhFGhyPuJJ_-HUH4fXa&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDtMEJB_02EYb5fPBVCLCi0Yt2eNrHIh8zZVuB0ztZKevHwS8wPaMpxoCceYQAvD_BwE
+  
 - **Placa-mãe**: ATX DDR5 intermediária (chipset compatível LGA 1700)  
-- **RAM**: Crucial DDR5 16GB (2×8) 4800MHz — ~ **R$ 459,90** :contentReference[oaicite:0]{index=0}  
-- **SSD**: Kingston NV3 1TB NVMe — ~ **R$ 280-R$ 350** (varia pela loja) :contentReference[oaicite:1]{index=1}  
-- **Fonte**: ~ 650W, 80 Plus Bronze / Gold  
+
+https://www.kabum.com.br/produto/538406/placa-mae-gigabyte-b760m-gaming-intel-lga-1700-matx-ddr5-chipset-b760-wifi?utm_id=22041504672&gad_source=1&gad_campaignid=22049676843&gbraid=0AAAAADx-HyF-r1dBm80zjpONBNHJlFX73&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDqvO9lmuuWXr9zhjGW-CFOeNIZzfzRurDwyAojC6lKPmKGnNGtRvKhoCnmAQAvD_BwE
+
+- **RAM**: Crucial DDR5 16GB (2×8) 4800MHz 
+
+https://www.kabum.com.br/produto/478116/memoria-ram-crucial-desktop-ddr5-16gb-4800mhz-cl40-1-1v?utm_id=21434223550&gad_source=1&gad_campaignid=21426610959&gbraid=0AAAAADx-HyGjF91IeaqKvsRR3iTQRaCkq&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDnTBz-LDoxfiwbVI_j28te9M24HHBDApd_QDcVFosirlld21JhZ3BRoChwcQAvD_BwE
+
+- **[SSD**: Kingston NV3 1TB NVMe] — ~ **R$ 280-R$ 350** (varia pela loja) 
+
+https://www.kabum.com.br/produto/633107/ssd-kingston-1tb-padrao-nv3-m-2-2280-nvme-4-0-gen-4x4-leitura-6000-e-gravacao-4000mbps-ultra-rapido-snv3s-1000g?utm_id=21434223550&gad_source=1&gad_campaignid=21426610959&gbraid=0AAAAADx-HyGjF91IeaqKvsRR3iTQRaCkq&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDqgsVaJlPf89f-IqAgjvZM5v80t4zpQLU78Esi_IMm49S9WccplixBoC5TgQAvD_BwE
+
+- **Fonte**: ~ 650W, 80 Plus Bronze / Gold
+
+https://www.kabum.com.br/produto/369658/fonte-msi-mag-a650bn-650w-80-plus-bronze-pfc-ativo-com-cabo-preto-306-7zp2b22-ce0?utm_id=21434223550&gad_source=1&gad_campaignid=21426610959&gbraid=0AAAAADx-HyGjF91IeaqKvsRR3iTQRaCkq&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDuLhvnbLGC5Mee6kYQhEcdU6BAvo6NzNTMz7QircWhQUWwv2mt-2NRoC5ZUQAvD_BwE
+  
 - **Gabinete**: Mid Tower com bom fluxo de ar  
+
+https://www.kabum.com.br/produto/713685/gabinete-kalkan-midgard-mid-tower-lateral-em-vidro-micro-atx-preto-klk00039?utm_id=22446425993&gad_source=1&gad_campaignid=22446425993&gbraid=0AAAAADx-HyGlj6T1XxMYoXzBSO3qV5Mk9&gclid=CjwKCAjwxfjGBhAUEiwAKWPwDgwacXkNkFSWLqcxlFPQY1JPr4uZVky-uNJmcvNxYrFy2qdewZ-QLxoCq5QQAvD_BwE
 
 **⮕ Estimativa total**: dentro dos **R$ 6.500** (dependendo de marcas e frete)
 
