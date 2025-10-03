@@ -12,8 +12,8 @@
 ### 📅 Duração
 
 * Início: 24/09
-* Término: 01/10
-* Total: 2 Dias
+* Término: 03/10
+* Total: 3 Dias
 
 ---
 
