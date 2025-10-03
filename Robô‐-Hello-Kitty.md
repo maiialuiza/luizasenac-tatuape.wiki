@@ -1,1 +1,84 @@
-.lçç
+✅ Projeto: Robô Desviador de Obstáculos
+📅 Duração
+Início: 24/09
+Término: 03/10
+Total: 3 Dias
+
+
+🧰 Materiais Utilizados
+Sensor (1 ou 2 unidades)
+Motores
+Roda boba
+Fios
+Bateria 9V ou pack de pilhas
+Suporte para robô
+Suporte para baterias
+Parafusos e espaçadores
+
+
+✅ Tarefas Realizadas
+Definição dos componentes
+Separação de tarefas
+Montagem da estrutura
+Instalação dos motores e sensores
+Montagem do circuito eletrônico
+Testes de funcionamento
+Ajustes finais e entrega
+⚙️ Etapas da Montagem
+
+
+Montagem do chassi e fixação das rodas
+Instalação dos motores e roda boba
+Instalação do sensor ultrassônico na parte frontal
+Conexão dos componentes, fios etc na protoboard
+Testes e correções
+🧠 Lógica de Funcionamento
+
+
+O robô inicia e ativa o sensor ultrassônico
+Se a distância ao obstáculo for maior que 20 cm:
+Anda para frente
+Se a distância for menor ou igual a 20 cm:
+Para
+Verifica os lados
+Vira para o lado com mais espaço
+Repete esse processo continuamente
+🕒 Cronograma Resumido
+
+
+24/09: Planejamento e aquisição de materiais
+24/09: Montagem da estrutura
+24/09: Instalação de motores e sensores
+01/10: Montagem elétrica
+01/10: Testes e ajustes
+03/10: Verificações finais
+03/10: Apresentação e encerramento do projeto
+
+
+✅ Dificuldades Enfrentadas e Superadas
+Durante o processo de montagem, encontramos alguns desafios técnicos. Abaixo, listamos cada um deles com uma breve explicação:
+
+1. 🔥 Soldar
+Dificuldade: Controlar a temperatura do ferro e aplicar a quantidade certa de estanho sem criar curto-circuitos.
+Solução: Aprendemos a aquecer corretamente os componentes antes de aplicar a solda e usar a quantidade ideal de material.
+
+2. ✂️ Desencapar fios
+Dificuldade: Remover o isolamento dos fios sem danificar o condutor interno.
+Solução: Utilizamos ferramentas apropriadas (como alicate desencapador) e técnicas mais precisas para preservar os fios.
+
+3. ➕➖ Identificar o lado positivo e negativo
+Dificuldade: Risco de conectar os componentes de forma invertida, o que pode danificar o circuito.
+Solução: Estudamos os padrões de cores dos fios, usamos multímetro e consultamos esquemas elétricos para garantir as conexões corretas.
+
+4. 📟 Colocar o sensor
+Dificuldade: Posicionar corretamente o sensor nos pinos certos e garantir o funcionamento.
+Solução: Observamos o datasheet do sensor e testamos em protoboard antes da fixação definitiva.
+
+5. 🧵 Colocar os fios
+Dificuldade: Organizar e fixar os fios de forma firme e segura no circuito.
+Solução: Cortamos os fios no tamanho adequado, utilizamos conectores, fita isolante e técnicas de organização.
+
+🎉 Superamos Tudo!
+Apesar dos obstáculos, conseguimos superar todas essas dificuldades com paciência, aprendizado e trabalho em equipe.
+Agora temos mais confiança e habilidade para enfrentar novos projetos com mais segurança e precisão.
+
