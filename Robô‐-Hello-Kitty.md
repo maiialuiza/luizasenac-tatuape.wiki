@@ -103,20 +103,3 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 
 ---
 
-## 📚 Navegação (índice interno)
-
-- [📅 Duração](#-duração)
-- [🧰 Materiais Utilizados](#-materiais-utilizados)
-- [✅ Tarefas Realizadas](#-tarefas-realizadas)
-- [⚙️ Etapas da Montagem](#-etapas-da-montagem)
-- [🧠 Lógica de Funcionamento](#-lógica-de-funcionamento)
-- [🕒 Cronograma Resumido](#-cronograma-resumido)
-- [✅ Dificuldades Enfrentadas e Superadas](#-dificuldades-enfrentadas-e-superadas)
-  - [🔥 Soldar](#1-🔥-soldar)
-  - [✂️ Desencapar fios](#2-✂️-desencapar-fios)
-  - [➕➖ Identificar o lado positivo e negativo](#3--identificar-o-lado-positivo-e-negativo)
-  - [📟 Colocar o sensor](#4-📟-colocar-o-sensor)
-  - [🧵 Colocar os fios](#5-🧵-colocar-os-fios)
-- [🎉 Superamos Tudo!](#-superamos-tudo)
-
----
