@@ -102,4 +102,6 @@ Apesar dos obstáculos, **conseguimos superar todas essas dificuldades com paci�
 Agora temos mais confiança e habilidade para enfrentar novos projetos com mais segurança e precisão.
 
 ---
+<img width="1181" height="1748" alt="image" src="https://github.com/user-attachments/assets/8297c38e-ffe2-49a5-bfa2-4e38ee4d563a" />
+<img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/056a84ba-96cd-4bf2-9b91-705a1e08c949" />
 
