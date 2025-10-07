@@ -277,7 +277,7 @@ Interface limite teórico | ~ 600 MB/s (“SATA III” / “SATA 6 Gb/s”) (Wik
 <hr>
 <p>Se quiser, posso montar <strong>comparativo gráfico</strong> entre esse BX500 e SSDs NVMe modernos (por exemplo: diferença de velocidade, onde o gargalo está), ou sugerir <strong>melhores SSDs para seu uso específico</strong> (jogos, edição, servidor). Você quer isso?</p></body></html><!--EndFragment-->
 </body>
-</html>Aqui vai uma versão em **Markdown** com **desempenho**, **marcas concorrentes**, **preços atuais (aproximados)** e **usos recomendados** para SSDs SATA:
+
 
 ---
 
