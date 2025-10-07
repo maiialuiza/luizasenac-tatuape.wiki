@@ -259,10 +259,7 @@ https://www.kabum.com.br/produto/713685/gabinete-kalkan-midgard-mid-tower-latera
 **AULA DO DIA 07/10/25**
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Aqui vai uma versão em <strong>Markdown</strong> com <strong>desempenho</strong>, <strong>marcas concorrentes</strong>, <strong>preços atuais (aproximados)</strong> e <strong>usos recomendados</strong> para SSDs SATA:</p>
-<hr>
+
 <h2>📊 Desempenho do SSD SATA (ex: Crucial BX500 1 TB)</h2>
 
 Métrica | Especificação oficial / observada* | Comentários práticos
@@ -274,9 +271,7 @@ Operações aleatórias (4K, IOPS) | Relativamente modestas comparadas a SSDs ma
 Interface limite teórico | ~ 600 MB/s (“SATA III” / “SATA 6 Gb/s”) (Wikipédia) | Em prática, overheads e controle limitam abaixo disso
 
 
-<hr>
-<p>Se quiser, posso montar <strong>comparativo gráfico</strong> entre esse BX500 e SSDs NVMe modernos (por exemplo: diferença de velocidade, onde o gargalo está), ou sugerir <strong>melhores SSDs para seu uso específico</strong> (jogos, edição, servidor). Você quer isso?</p></body></html><!--EndFragment-->
-</body>
+
 
 
 ---
