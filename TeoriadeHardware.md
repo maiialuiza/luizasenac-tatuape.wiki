@@ -231,13 +231,36 @@ https://www.kabum.com.br/produto/713685/gabinete-kalkan-midgard-mid-tower-latera
 
 ## 🖼️ PC para 1440p Jogos, modo história — até ~ **R$ 10.000**
 
-- **GPU**: Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB GDDR7  
+
+- **GPU**: Gigabyte NVIDIA GeForce RTX 5070 Windforce SFF, 12GB GDDR7 
+
+https://www.kabum.com.br/produto/726401/placa-de-video-rtx-5070-windforce-sff-12g-gigabyte-nvidia-geforce-12gb-gddr7-192bits-dlss-ray-tracing-9vn5070w-00-g10?utm_id=22429436057&gad_source=1&gad_campaignid=22429436057&gbraid=0AAAAADx-HyGfAIoIBbACuQaWAXVTpcY3R&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjzTpD7Pu3-cjZSGLllcyXs2caUlGDvPqztQJe1-1mJloGMiZ4t5il4aAiPNEALw_wcB
+ 
 - **CPU**: Intel Core i9-12900, 16C/24T  
+
+https://www.terabyteshop.com.br/produto/20116/processador-intel-core-i9-12900-24ghz-51ghz-turbo-12-geracao-16-cores-24-threads-lga-1700?gad_source=1&gad_campaignid=16775129218&gbraid=0AAAAADm8AXTBn-i7bAhEJmfPHAJfW9k5u&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjwnSCeOzRmpr5lkbjH_fe81Wc6VllzONHX4f8Uv1OZbgceJU1_JwpYaApGCEALw_wcB
+
+
 - **Placa-mãe**: mATX/ATX DDR5 compatível com a plataforma LGA 1700  
+
+https://www.terabyteshop.com.br/produto/31719/placa-mae-msi-pro-b760m-p-ddr5-chipset-b760-intel-lga-1700-matx-ddr5?gad_source=1&gad_campaignid=16136003025&gbraid=0AAAAADm8AXRN_SPEer2heWC-wc4j3BSKy&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjxPkfPoIFwaPfUMgc8wwdW8bDFn0vqL0GUrC8acgYTV3FKt0aM3VeYaAm4KEALw_wcB
+
 - **RAM**: 32GB (2×16) DDR5 5600-6000 MHz, baixa latência ideal — ex: Kingston Fury ou similar  
-- **SSD**: Adata XPG Gammix S70 Blade 1TB NVMe — rápido para carregar jogos pesados :contentReference[oaicite:2]{index=2}  
+
+https://www.kabum.com.br/produto/264719/memoria-ram-kingston-fury-beast-32gb-2x16gb-5200mhz-ddr5-cl40-para-intel-xmp-preto-kf552c40bbk2-32?utm_id=22429436051&gad_source=1&gad_campaignid=22429436051&gbraid=0AAAAADx-HyFquidZi3NPkbTUh9u8Pv2Rp&gclid=Cj0KCQjwl5jHBhDHARIsAB0Yqjy1nb2cpCYJQ2VI8UU1z61hI6Zh_paoC_wCR6v6IWPU7LnFT-D5JCgaAoVXEALw_wcB
+
+- **SSD**: Adata XPG Gammix S70 Blade 1TB NVMe — rápido para carregar jogos pesados 
+
+terabyteshop.com.br/produto/25631/ssd-xpg-gammmix-s70-blade-512gb-m2-2280-nvme-leitura-7200mbs-e-gravacao-2600mbs-agammixs70b-512g-cs?gad_source=1&gad_campaignid=16136149390&gbraid=0AAAAADm8AXSOk9qEshe_M3d5Fvl7vfPeY&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjwhR-MWMf9MtM1WhD4rmH4UQiqKKVlKH3a6tAYBujkUKz46Tw17SGAaAhXEEALw_wcB
+  
 - **Fonte**: ~ 750-850W, 80 Plus Gold, modular de preferência  
+
+https://www.kabum.com.br/produto/603225/fonte-husky-sledger-850w-80-plus-gold-cybenetics-gold-pfc-ativo-full-modular-bivolt-hfn850pt?utm_id=22429436054&gad_source=1&gad_campaignid=22429436054&gbraid=0AAAAADx-HyFIHiAMG8tZQ6VIW1k5JhgAj&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjxhLu2cC4XvYEQrq1pXLxlEWBKtq9o6Cn-GmrZD9VXqXzZiIjLiJcwaAnerEALw_wcB
+
 - **Gabinete**: Mid/Full Tower com boa ventilação e espaço para a GPU  
+
+https://www.kabum.com.br/produto/613887/gabinete-gamer-rise-mode-galaxy-glass-standard-v2-mid-tower-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggst2-fb?utm_id=22446425993&gad_source=1&gad_campaignid=22446425993&gbraid=0AAAAADx-HyHK3gFK--ziP_dFjWj-5zv4x&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjxNUdqCrnm-qzxzEKwdAfdRtTsl_ll5SKTj2DIoMr8CdlAIvKhDcawaAmQBEALw_wcB
+
 
 **⮕ Estimativa total**: próximo de **R$ 9.500-10.000**, dependendo de promoções e frete
 
