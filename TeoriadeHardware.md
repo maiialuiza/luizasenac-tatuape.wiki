@@ -469,3 +469,9 @@ Um SSD com **MTBF de 1.500.000 horas** → significa que **estatisticamente** el
 
 
 
+80 plus 
+
+<img width="768" height="308" alt="image" src="https://github.com/user-attachments/assets/dcf2a519-2956-4118-8fdf-c066f96d05c7" />
+
+
+
