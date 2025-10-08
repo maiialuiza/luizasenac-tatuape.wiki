@@ -372,3 +372,51 @@ Os preços variam muito por região, loja, promoções, câmbio, etc. Aqui vão 
  **AULA DO DIA 08/11/2025**
 
 
+## ⚙️ O que é MTBF
+
+**MTBF** (*Mean Time Between Failures*) significa **Tempo Médio Entre Falhas**.  
+É uma **medida de confiabilidade** usada para estimar **quanto tempo um equipamento pode funcionar antes de apresentar uma falha**.
+
+---
+
+### 💡 Explicando de forma simples
+
+O **MTBF** mostra **quanto tempo (em horas, dias ou anos)** um dispositivo deve funcionar **sem parar**, **em média**, antes de quebrar.
+
+Por exemplo:  
+Um SSD com **MTBF de 1.500.000 horas** → significa que **estatisticamente** ele pode operar **por cerca de 171 anos** sem falhar.  
+> ⚠️ Isso não quer dizer que ele realmente vai durar tudo isso — é apenas uma **estimativa teórica de confiabilidade**.
+
+---
+
+### 🧩 Fórmula básica
+
+\[
+\text{MTBF} = \frac{\text{Tempo total de operação}}{\text{Número de falhas}}
+\]
+
+---
+
+### 🖥️ Onde é usado
+
+- Discos rígidos (HDs) e SSDs  
+- Fontes de alimentação  
+- Servidores e sistemas industriais  
+- Componentes eletrônicos  
+
+---
+
+### 🧠 Resumo rápido
+
+| Termo | Significado | Serve para quê |
+|:------|:-------------|:----------------|
+| **MTBF** | Mean Time Between Failures | Estimar o tempo médio até uma falha |
+| **Alta MTBF** | Melhor | Mais confiável e durável |
+| **Baixa MTBF** | Pior | Maior chance de falhas |
+
+---
+
+📊 **Em resumo:** quanto **maior o MTBF**, **mais confiável** é o componente!
+
+
+
