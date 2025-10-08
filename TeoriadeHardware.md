@@ -269,33 +269,34 @@ https://www.kabum.com.br/produto/613887/gabinete-gamer-rise-mode-galaxy-glass-st
 ## 🧰 PC para Trabalho pesado & Edição de vídeo — até ~ **R$ 8.000**
 
 
+
 - **GPU**: RTX 4060 8GB ou equivalente que suporte aceleração de vídeo, CUDA/RTX etc  
 
-
+https://www.kabum.com.br/produto/708642/placa-de-video-rtx-4060-8gb-gddr6-128-bits-xlr8-dual-fan-verto-pny
 
 - **CPU**: AMD Ryzen 7-7700 ou equivalente de alto desempenho em multitarefa  
 
-
+https://www.amazon.com.br/Processador-AMD-7700X-Threads-Graphics/dp/B0BBHHT8LY/ref=asc_df_B0BBHHT8LY?mcid=3c7eafcd52273ebb84a3ba73f2eea542&tag=googleshopp00-20&linkCode=df0&hvadid=709884378235&hvpos=&hvnetw=g&hvrand=5821273255793470141&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196420&hvtargid=pla-1814263214368&psc=1&language=pt_BR&gad_source=1
 
 - **Placa-mãe**: AM5 ou compatível, com boas opções de I/O para armazenamento externo e portas USB rápidas  
 
-
+https://www.pichau.com.br/placa-mae-msi-pro-b650m-p-ddr5-socket-amd-am5-m-atx-chipset-amd-b650-pro-b650m-p?gad_source=1&gad_campaignid=17426025554&gbraid=0AAAAADvAK93gEO9Dvi93eNG88U2vmuVlk&gclid=Cj0KCQjwl5jHBhDHARIsAB0Yqjz0c6qZehc2XaWdMbz06ZcpSCHLuu6nPsX-4nm3nYFkT7O9zw3VNNIaAtB0EALw_wcB
 
 - **RAM**: 32GB DDR5 — 6000 MHz ou o mais alto que for estável dentro do orçamento  
 
-
+https://www.kabum.com.br/produto/616569/memoria-ram-kingston-fury-beast-expo-32gb-6000mt-s-ddr5-dimm-cl30-preto-kf560c30bbe-32?utm_id=22429436051&gad_source=1&gad_campaignid=22429436051&gbraid=0AAAAADx-HyFquidZi3NPkbTUh9u8Pv2Rp&gclid=Cj0KCQjwl5jHBhDHARIsAB0Yqjy9FuxYP7BherqnvvnCtvyxyWss2AInp-eJgtKeFmMjrDGHb7xXMsgaAi3iEALw_wcB
 
 - **SSD**: Kingston NV3 1TB NVMe ou um NVMe 
 
-
+https://www.amazon.com.br/Kingston-2280-NVMe-SNV3S-1000G/dp/B0DBR3DZWG/ref=asc_df_B0DBR3DZWG?mcid=cb87e542858c3ca3bfcfc593825bdfc9&tag=googleshopp00-20&linkCode=df0&hvadid=709884378232&hvpos=&hvnetw=g&hvrand=16599069158310585961&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2344765275495&psc=1&language=pt_BR&gad_source=1
  
 - **Fonte**: 750W-850W Gold, para suportar picos)  
 
-
+https://www.kabum.com.br/produto/603225/fonte-husky-sledger-850w-80-plus-gold-cybenetics-gold-pfc-ativo-full-modular-bivolt-hfn850pt?utm_id=22429436054&gad_source=1&gad_campaignid=22429436054&gbraid=0AAAAADx-HyFIHiAMG8tZQ6VIW1k5JhgAj&gclid=Cj0KCQjwl5jHBhDHARIsAB0YqjxOhBJNHheicpbDWyY_Pmy3VWOrIoxissD3Pn2--g7Y6fdGcehNm-saAp1lEALw_wcB
 
 - **Gabinete**: Espaçoso, com bom resfriamento, preferível com 2 ventoinhas frontais + exaustor traseiro  
 
-
+https://www.amazon.com.br/Gabinete-TGT-Mini-Tower-Acr%C3%ADlico-TGT-JSRV2-BKGF02/dp/B0F5X71SYY/ref=asc_df_B0F5X71SYY?mcid=56bd9ab6fcb4310882813087f78409f7&tag=googleshopp00-20&linkCode=df0&hvadid=709884378154&hvpos=&hvnetw=g&hvrand=10520321502971553750&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196420&hvtargid=pla-2420408595015&psc=1&language=pt_BR&gad_source=1
 
 
 ---
