@@ -268,13 +268,35 @@ https://www.kabum.com.br/produto/613887/gabinete-gamer-rise-mode-galaxy-glass-st
 
 ## 🧰 PC para Trabalho pesado & Edição de vídeo — até ~ **R$ 8.000**
 
+
 - **GPU**: RTX 4060 8GB ou equivalente que suporte aceleração de vídeo, CUDA/RTX etc  
+
+
+
 - **CPU**: AMD Ryzen 7-7700 ou equivalente de alto desempenho em multitarefa  
+
+
+
 - **Placa-mãe**: AM5 ou compatível, com boas opções de I/O para armazenamento externo e portas USB rápidas  
+
+
+
 - **RAM**: 32GB DDR5 — 6000 MHz ou o mais alto que for estável dentro do orçamento  
-- **SSD**: Kingston NV3 1TB NVMe ou um NVMe mais rápido se achar em promoção (~ R$ 280-350) :contentReference[oaicite:3]{index=3}  
+
+
+
+- **SSD**: Kingston NV3 1TB NVMe ou um NVMe 
+
+
+ 
 - **Fonte**: 750W-850W Gold, para suportar picos)  
+
+
+
 - **Gabinete**: Espaçoso, com bom resfriamento, preferível com 2 ventoinhas frontais + exaustor traseiro  
+
+
+
 
 ---
 
