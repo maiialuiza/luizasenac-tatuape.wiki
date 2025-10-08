@@ -418,7 +418,7 @@ Os preços variam muito por região, loja, promoções, câmbio, etc. Aqui vão 
 [4]: https://www.crucial.com/ssd/bx500/ct1000bx500ssd1?utm_source=chatgpt.com "Crucial BX500 1TB 3D NAND SATA 2.5-inch SSD"
 
 
- **AULA DO DIA 08/11/2025**
+# 🖥️ Aula do dia 08/10/2025
 
 
 ## ⚙️ O que é MTBF
