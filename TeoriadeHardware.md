@@ -302,7 +302,10 @@ https://www.amazon.com.br/Gabinete-TGT-Mini-Tower-Acr%C3%ADlico-TGT-JSRV2-BKGF02
 ---
 
 
-**AULA DO DIA 07/10/2025**
+# 🖥️ Aula do dia 07/10/2025
+
+
+---
 
 
 
