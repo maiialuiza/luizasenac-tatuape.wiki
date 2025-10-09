@@ -1,9 +1,8 @@
 # ✅ Projeto: Robô Desviador de Obstáculos
 
-<img width="1181" height="1748" alt="image" src="https://github.com/user-attachments/assets/fdbcf96a-4b87-46c9-9de6-536f386ab09e" />
+<img width="1181" height="1748" alt="image" src="https://github.com/user-attachments/assets/d063a141-f300-4788-8c50-518b564dd22d" />
+<img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/5529ff8a-3482-4a41-a24b-bebac358990f" />
 
-<img width="1240" height="1754" alt="image" src="https://github.com/user-attachments/assets/f92fc24d-476d-48b6-845e-d067499078a0" />
--
 
 ## 📅 Duração
 
