@@ -105,7 +105,7 @@ Apesar dos obstáculos, **conseguimos superar todas essas dificuldades com paci�
 Agora temos mais confiança e habilidade para enfrentar novos projetos com mais segurança e precisão.
 
 ---
-# 🤖 Circuito do Robô Hello Kitty
+# 🤖 Circuito do Robô RaMiLuZa
 
 <img width="852" height="408" alt="image" src="https://github.com/user-attachments/assets/9446a1db-4485-4dc5-bae2-76cace0cd00e" />
 
