@@ -107,6 +107,6 @@ Agora temos mais confiança e habilidade para enfrentar novos projetos com mais 
 ---
 # 🤖 Circuito do Robô Hello Kitty
 
-<img width="820" height="590" alt="image" src="https://github.com/user-attachments/assets/85fc5c46-1d86-4316-8136-01d4cc240364" />
+<img width="852" height="408" alt="image" src="https://github.com/user-attachments/assets/9446a1db-4485-4dc5-bae2-76cace0cd00e" />
 
 
